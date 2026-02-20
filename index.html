@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rui Ramos e Filhos, Lda | Comércio Grossista Hortofrutícola</title>
+    <meta name="description" content="Especialistas na comercialização grossista de frutas e hortícolas. Sedeados no MARL, ligamos os melhores agricultores ao seu negócio com máxima frescura.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            forest: '#2C4C3B',  // Verde Escuro (Azeitona/Floresta)
+                            leaf: '#65A30D',    // Verde Fresco (Lima/Folha)
+                            earth: '#D97706',   // Tom Terra/Laranja para contrastes
+                            light: '#F8FAFC'    // Branco sujo/Fresco
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'], 
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-light antialiased text-slate-800 font-sans selection:bg-brand-leaf selection:text-white">
+
+    <header class="absolute w-full top-0 z-50 border-b border-white/20 transition-all duration-300" id="main-header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                
+                <div class="flex-shrink-0 flex items-center cursor-pointer">
+                    <a href="index.html" class="group flex items-center gap-3">
+                        <div class="flex flex-col">
+                            <span class="font-serif font-bold text-2xl tracking-tight text-white leading-none mb-1">Rui Ramos e Filhos</span>
+                            <span class="text-[10px] text-white/70 uppercase tracking-widest font-semibold leading-none">Comércio Grossista Hortofrutícola</span>
+                        </div>
+                    </a>
+                </div>
+
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-sm font-medium text-brand-leaf transition-colors">Início</a>
+                    <a href="sobre.html" class="text-sm font-medium text-white hover:text-brand-leaf transition-colors">A Empresa</a>
+                    <a href="produtos.html" class="text-sm font-medium text-white hover:text-brand-leaf transition-colors">Produtos</a>
+                    <a href="contactos.html" class="text-sm font-medium text-white hover:text-brand-leaf transition-colors">Contactos</a>
+                </nav>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-btn" class="text-white hover:text-brand-leaf focus:outline-none">
+                        <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div id="mobile-menu" class="hidden fixed top-24 left-0 w-full bg-brand-forest border-b border-white/10 flex-col py-4 px-6 shadow-2xl md:hidden z-40">
+        <a href="index.html" class="py-4 text-sm font-bold uppercase tracking-wider text-brand-leaf border-b border-white/10">Início</a>
+        <a href="sobre.html" class="py-4 text-sm font-bold uppercase tracking-wider text-white hover:text-brand-leaf border-b border-white/10">A Empresa</a>
+        <a href="produtos.html" class="py-4 text-sm font-bold uppercase tracking-wider text-white hover:text-brand-leaf border-b border-white/10">Produtos</a>
+        <a href="contactos.html" class="py-4 text-sm font-bold uppercase tracking-wider text-white hover:text-brand-leaf border-b border-white/10">Contactos</a>
+        <a href="contactos.html" class="mt-6 py-4 text-center text-sm font-bold uppercase tracking-wider text-white bg-brand-leaf rounded-lg">Visite-nos no MARL</a>
+    </div>
+
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-40 overflow-hidden flex items-center min-h-[90vh] md:min-h-[85vh]">
+        
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1610348725531-843dff563e2c?q=80&w=2000&auto=format&fit=crop" 
+                alt="Seleção de Frutas e Hortícolas" 
+                class="w-full h-full object-cover object-center" />
+            <div class="absolute inset-0 bg-brand-forest/60"></div>
+        </div>
+        
+        <div class="absolute inset-0 bg-gradient-to-r from-brand-forest/95 via-brand-forest/80 to-transparent z-0"></div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="max-w-2xl">
+                
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/20 bg-white/5 backdrop-blur-md mb-6">
+                    <span class="w-2 h-2 rounded-full bg-brand-leaf animate-pulse"></span>
+                    <span class="text-sm font-semibold text-white tracking-widest uppercase">Presentes diariamente no MARL</span>
+                </div>
+                
+                <h1 class="text-5xl md:text-6xl lg:text-7xl font-serif font-bold text-white leading-[1.15] mb-6">
+                    O Melhor da Agricultura, <br>
+                    <span class="text-brand-leaf italic">Selecionado para Si.</span>
+                </h1>
+                
+                <p class="text-lg md:text-xl text-white/90 mb-10 leading-relaxed">
+                    Especialistas na comercialização grossista de frutas e hortícolas. Ligamos os melhores agricultores nacionais ao seu negócio, garantindo volume, rigor e a máxima frescura todos os dias.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="produtos.html" class="inline-flex justify-center items-center gap-2 px-8 py-4 text-base font-bold text-white bg-brand-leaf hover:bg-[#52850a] rounded-xl transition-all duration-300 shadow-lg shadow-brand-leaf/30 hover:-translate-y-1">
+                        Os Nossos Produtos
+                    </a>
+                    <a href="#pilares" class="inline-flex justify-center items-center gap-2 px-8 py-4 text-base font-bold text-white bg-transparent border border-white/40 hover:border-white hover:bg-white/10 rounded-xl transition-all duration-300 backdrop-blur-sm">
+                        Como Trabalhamos
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none z-10">
+            <svg class="relative block w-full h-[50px] md:h-[80px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C89.71,114.62,204.61,76.51,321.39,56.44Z" class="fill-brand-light"></path>
+            </svg>
+        </div>
+    </section>
+
+    <section id="pilares" class="py-20 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-brand-leaf font-bold tracking-widest uppercase text-sm mb-3">A Nossa Operação</h2>
+                <h3 class="text-3xl md:text-4xl font-serif font-bold text-brand-forest leading-tight">
+                    O elo de confiança entre o campo e o retalho.
+                </h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                
+                <div class="text-center p-6 bg-white rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 mx-auto bg-brand-light rounded-full flex items-center justify-center mb-6 text-brand-leaf">
+                        <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-serif font-bold text-slate-800 mb-3">Sedeados no MARL</h4>
+                    <p class="text-slate-600 leading-relaxed">Operamos diariamente no Pavilhão A06, Box 16, garantindo uma plataforma central e acessível para todos os nossos clientes profissionais.</p>
+                </div>
+
+                <div class="text-center p-6 bg-white rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 mx-auto bg-brand-light rounded-full flex items-center justify-center mb-6 text-brand-earth">
+                        <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-serif font-bold text-slate-800 mb-3">Rede de Parceiros</h4>
+                    <p class="text-slate-600 leading-relaxed">Trabalhamos lado a lado com os melhores agricultores nacionais, selecionando na origem para garantir calibres consistentes e qualidade superior.</p>
+                </div>
+
+                <div class="text-center p-6 bg-white rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 mx-auto bg-brand-light rounded-full flex items-center justify-center mb-6 text-brand-leaf">
+                        <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0" />
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-serif font-bold text-slate-800 mb-3">Logística Rápida</h4>
+                    <p class="text-slate-600 leading-relaxed">Alta rotatividade de stock e resposta imediata. Os nossos produtos chegam rapidamente do campo à sua banca ou supermercado.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                <div class="max-w-2xl">
+                    <h2 class="text-brand-earth font-bold tracking-widest uppercase text-sm mb-3">O Que Oferecemos</h2>
+                    <h3 class="text-3xl md:text-5xl font-serif font-bold text-brand-forest leading-tight">
+                        Frescura que se sente em cada caixa.
+                    </h3>
+                </div>
+                <a href="produtos.html" class="inline-flex items-center font-bold text-brand-leaf hover:text-brand-forest transition-colors group">
+                    Ver todos os produtos 
+                    <svg class="w-5 h-5 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <a href="produtos.html" class="group relative rounded-2xl overflow-hidden aspect-[4/3] md:aspect-[16/9] shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?q=80&w=1000&auto=format&fit=crop" alt="Fruta Fresca" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-forest/90 via-brand-forest/30 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-8">
+                        <h4 class="text-3xl font-serif font-bold text-white mb-2">Frutas da Época</h4>
+                        <p class="text-white/80">Pêra Rocha do Oeste, Maçãs, Citrinos e Frutos de Caroço.</p>
+                    </div>
+                </a>
+
+                <a href="produtos.html" class="group relative rounded-2xl overflow-hidden aspect-[4/3] md:aspect-[16/9] shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1595855761858-8e6587c65c69?q=80&w=1000&auto=format&fit=crop" alt="Hortícolas" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-forest/90 via-brand-forest/30 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-8">
+                        <h4 class="text-3xl font-serif font-bold text-white mb-2">Hortícolas Frescos</h4>
+                        <p class="text-white/80">Seleção rigorosa para abastecimento diário do retalho.</p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-brand-forest relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5" style="background-image: url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'1\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-5xl font-serif font-bold text-white mb-6">Procura um parceiro agrícola de confiança para o seu negócio?</h2>
+            <p class="text-brand-light/80 text-lg mb-10 max-w-2xl mx-auto">
+                Abastecemos cadeias de retalho, mercados e distribuidores com garantia de volume, qualidade e rastreabilidade.
+            </p>
+            <a href="contactos.html" class="inline-flex justify-center items-center px-8 py-4 text-lg font-bold text-white bg-brand-earth hover:bg-orange-600 rounded-xl transition-all duration-300 shadow-xl shadow-brand-earth/20 hover:-translate-y-1">
+                Fale com a Nossa Equipa Comercial
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-[#1A2E24] pt-16 pb-8 border-t border-brand-forest/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+            
+            <div class="md:col-span-2 text-left">
+                <div class="flex items-center gap-2 mb-6">
+                    <span class="font-serif font-bold text-2xl text-white italic">Rui Ramos e Filhos</span>
+                </div>
+                <p class="text-white/60 text-sm leading-relaxed max-w-sm italic">
+                    O seu parceiro de excelência na comercialização grossista de hortofrutícolas. Sedeados estrategicamente no MARL para servir o seu negócio com rigor familiar.
+                </p>
+            </div>
+
+            <div class="text-left">
+                <h4 class="text-white font-bold mb-6 font-serif tracking-wide italic">Navegação</h4>
+                <ul class="space-y-3 text-sm text-white/60 italic">
+                    <li><a href="index.html" class="hover:text-brand-leaf transition-colors text-white font-bold">Início</a></li>
+                    <li><a href="sobre.html" class="hover:text-brand-leaf transition-colors">A Empresa</a></li>
+                    <li><a href="produtos.html" class="hover:text-brand-leaf transition-colors">Produtos</a></li>
+                    <li><a href="contactos.html" class="hover:text-brand-leaf transition-colors">Contactos</a></li>
+                </ul>
+            </div>
+
+            <div class="text-left">
+                <h4 class="text-white font-bold mb-6 font-serif tracking-wide italic">Contactos</h4>
+                <ul class="space-y-4 text-sm text-white/60 italic">
+                    <li class="flex items-start">
+                        <svg class="w-5 h-5 text-brand-leaf mr-3 flex-shrink-0 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0zM15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                        </svg>
+                        <div>
+                            <span class="font-bold text-white">MARL</span><br/>
+                            Pavilhão A06, Box 16<br/>
+                            2660-421 São Julião do Tojal
+                        </div>
+                    </li>
+                    <li class="flex items-center">
+                        <svg class="w-5 h-5 text-brand-leaf mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                        </svg>
+                        <div class="flex flex-col">
+                            <a href="tel:+351917218338" class="hover:text-white transition-colors">917 218 338</a>
+                            <a href="tel:+351917327755" class="hover:text-white transition-colors text-xs opacity-75">917 327 755 (Rui Ramos)</a>
+                        </div>
+                    </li>
+                    <li class="flex items-center">
+                        <svg class="w-5 h-5 text-brand-leaf mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
+                        <a href="mailto:geral@ruiramosefilhos.pt" class="hover:text-white transition-colors">geral@ruiramosefilhos.pt</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-white/40 text-[10px] tracking-wider italic text-center md:text-left">
+                &copy; <span id="ano-atual"></span> Rui Ramos e Filhos, Lda. Todos os direitos reservados. | R. da Fonte 10, Boavista, 2560-038 A-dos-Cunhados
+            </p>
+            <p class="text-white/40 text-xs font-bold uppercase tracking-widest flex items-center gap-1 italic">
+                Powered by 
+                <a href="#" class="text-brand-leaf hover:text-white transition-colors">OESTELAB</a>
+            </p>
+        </div>
+    </div>
+</footer>
+
+    <script>
+        // 1. Interatividade do Header (Fica com fundo verde quando se faz scroll)
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('bg-brand-forest/95', 'backdrop-blur-md', 'shadow-md');
+                header.classList.remove('border-b', 'border-white/20');
+            } else {
+                header.classList.remove('bg-brand-forest/95', 'backdrop-blur-md', 'shadow-md');
+                header.classList.add('border-b', 'border-white/20');
+            }
+        });
+
+        // 2. Lógica do Menu Mobile
+        const btn = document.getElementById('mobile-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+        });
+
+        // 3. Ano Atual Automático no Footer
+        document.getElementById('ano-atual').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
